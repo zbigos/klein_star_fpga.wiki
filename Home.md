@@ -1,4 +1,9 @@
 ## Welcome to the klein_star_fpga wiki!
-1. Project description
-2. [[Environment setup|Setup]]
-3. Current state
+Project description:
+
+This project was started as university curse project.
+Our goal is to make a board with ECP5 FPGA on it that is capable of running Linux.
+
+
+- [[Board description|Board]]
+- [[Environment setup|Setup]]
